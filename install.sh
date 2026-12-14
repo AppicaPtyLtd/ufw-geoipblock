@@ -147,15 +147,10 @@ if [ ! -z "$CURRENT_IP" ]; then
     echo " Your current connection is from: $CURRENT_IP"
     echo " If your IP is NOT in $SOURCE_COUNTRY, you WILL be PERMANENTLY LOCKED OUT."
     echo "==============================================================="
-    read -r -p "Are you sure you want to proceed? (type 'yes' to continue): " CONFIRM
-    if [ "$CONFIRM" != "yes" ]; then
-        echo "Installation cancelled."
-        exit 1
-    fi
 fi
 
 echo "--- [1/5] Checking dependencies ---"
-DEPENDENCIES=(xtables-addons-common libtext-csv-xs-perl pkg-config ipset ufw curl)
+DEPENDENCIES=(xtables-addons-common libencode-perl libtext-csv-xs-perl pkg-config ipset ufw curl)
 MISSING_PKGS=()
 for pkg in "${DEPENDENCIES[@]}"; do
     if ! dpkg -l "$pkg" >/dev/null 2>&1; then
