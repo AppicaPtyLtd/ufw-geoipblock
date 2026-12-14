@@ -41,7 +41,7 @@ The `install.sh` script attempts to install the following dependencies via `apt-
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/jassdack/ufw-geoipblock.git
+git clone https://github.com/AppicaPtyLtd/ufw-geoipblock.git
 cd ufw-geoipblock
 
 # Option A: Dry-Run (Print rules without applying)
